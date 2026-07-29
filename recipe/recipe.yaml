@@ -1,5 +1,5 @@
 context:
-  version: "0.2.1"
+  version: "0.3.0"
 
 package:
   name: xeo
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/x/xeo/xeo-${{ version }}.tar.gz
-  sha256: db7fd09877933012f5620a2f69d4567e2cbb78f19157e7c4581ad8fe7f8c8582
+  sha256: ff1f5d10d67b00d0117406797737bac9b11660610d23e9b7be7f82625e84edfc
 
 build:
   noarch: python
@@ -22,6 +22,7 @@ requirements:
   run:
     - python >=${{ python_min }}
     - pandas >=2.0.3
+    - platformdirs >=3.0
     - python-box >=6.0
 
 tests:
