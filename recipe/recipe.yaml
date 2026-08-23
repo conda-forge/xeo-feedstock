@@ -1,5 +1,5 @@
 context:
-  version: "0.3.0"
+  version: "0.4.0"
 
 package:
   name: xeo
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/x/xeo/xeo-${{ version }}.tar.gz
-  sha256: ff1f5d10d67b00d0117406797737bac9b11660610d23e9b7be7f82625e84edfc
+  sha256: 737880aa1ad6beb327481d5d690a124d17e48a0309edc6b124aad0381fc2aa32
 
 build:
   noarch: python
